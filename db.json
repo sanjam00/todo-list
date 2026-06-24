@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "name": "Clean Floors",
+      "due-date": "1/5/26",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "name": "Clean Bathroom",
+      "due-date": "1/5/26",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "name": "Study for History exam",
+      "due-date": "1/10/26",
+      "completed": false
+    }
+  ]
+}
